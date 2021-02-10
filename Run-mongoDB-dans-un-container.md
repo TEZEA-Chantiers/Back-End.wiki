@@ -29,3 +29,7 @@ Explications :
 *     –name my-mongo-dev => nom personnalisé du container(vous pouvez mettre ce que vous voulez)
 *     -d => le container sera lancé en mode démon au sens linux donc en tâche de fond
 *     mongo => nom de l’image associée au container (i.e. celle que l’on a téléchargé plus tôt)* 
+
+Vous devez avoir votre container qui tourne !
+
+Si vous avez envie d'accéder au container il suffit de taper la commande `docker exec -it my-mongo-dev mongo` .
