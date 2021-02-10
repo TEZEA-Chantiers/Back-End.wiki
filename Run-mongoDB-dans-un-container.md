@@ -1,5 +1,3 @@
-# Run mongoDB dans un container
-
 ### Installer Docker
 
 Tout d'abords il faut installer docker ! Voici donc un lien qui vous permet de l'installer 
