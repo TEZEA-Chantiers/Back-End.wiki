@@ -5,7 +5,7 @@ Tout d'abords il faut installer docker ! Voici donc un lien qui vous permet de l
 
 ### Récupérer une image MongoDB
 
-`docker pull mongo:latest`
+`sudo docker pull mongo:latest`
 
 Il faudra peut être exécuter la commande ci dessus en sudo. En faisant un `docker images` vous pouvez vous assurer que vous avez bien une image mongo.
 
@@ -17,7 +17,7 @@ Afin de pouvoirs sauvegarder les bases de données, on spécifiera à Docker un 
 
 ### Lancer le server MongoDB
 
-`docker run -p 27017:27017 -v /opt/mongodb/db:/data/db --name my-mongo-dev -d mongo`
+`sudo docker run -p 27017:27017 -v /opt/mongodb/db:/data/db --name my-mongo-dev -d mongo`
 
 Explications :
 
