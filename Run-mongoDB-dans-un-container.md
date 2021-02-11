@@ -7,7 +7,7 @@ Tout d'abords il faut installer docker ! Voici donc un lien qui vous permet de l
 
 `sudo docker pull mongo:latest`
 
-En faisant un `docker images` vous pouvez vous assurer que vous avez bien une image mongo.
+En faisant un `sudo docker images` vous pouvez vous assurer que vous avez bien une image mongo.
 
 ### Créer des dossiers permanents pour les bases de données MongoDB
 
