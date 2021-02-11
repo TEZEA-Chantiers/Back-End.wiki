@@ -13,7 +13,7 @@ En faisant un `sudo docker images` vous pouvez vous assurer que vous avez bien u
 
 Afin de pouvoirs sauvegarder les bases de données, on spécifiera à Docker un binding de /data/db (qui est le lieu de stockage par défaut de MongoDB) vers un chemin local.
 
-`sudo mkdir -p /opt/mongodb/db`
+`mkdir -p /opt/mongodb/db`
 
 ### Lancer le server MongoDB
 
