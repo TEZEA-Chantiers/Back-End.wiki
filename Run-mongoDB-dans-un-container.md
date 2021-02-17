@@ -30,4 +30,4 @@ Explications :
 
 Vous devez avoir votre container qui tourne !
 
-Si vous avez envie d'accéder au container il suffit de taper la commande `docker exec -it mongodb-tezea mongo` .
+Si vous avez envie d'accéder au container il suffit de taper la commande `sudo docker exec -it mongodb-tezea mongo` .
